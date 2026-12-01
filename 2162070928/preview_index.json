@@ -1,7 +1,7 @@
 {
   "qq_number": "1716895718",
   "group_number": "2162070928",
-  "updated_at": "2026-12-01T12:54:14+00:00",
+  "updated_at": "2026-12-01T12:54:21+00:00",
   "skins": [
     {
       "name": "BunTea",
@@ -100,6 +100,13 @@
       "thumb": "傷口難癒合_闷.bdi_py_26_light_thumb.png",
       "full": "傷口難癒合_闷.bdi_py_26_light_thumb.png",
       "file_id": "asset_928027abd11341e287fd3f6fbdd427b5"
+    },
+    {
+      "name": "domo君",
+      "file": "DOMO_脆-无背景.bdi",
+      "thumb": "DOMO_脆-无背景.bdi_py_26_light_thumb.png",
+      "full": "DOMO_脆-无背景.bdi_py_26_light_thumb.png",
+      "file_id": "asset_cc02e71ae602400b8e28cb86f3bc688d"
     }
   ]
 }
