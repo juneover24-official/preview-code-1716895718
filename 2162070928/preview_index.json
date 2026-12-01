@@ -1,7 +1,7 @@
 {
   "qq_number": "1716895718",
   "group_number": "2162070928",
-  "updated_at": "2026-12-01T12:52:19+00:00",
+  "updated_at": "2026-12-01T12:52:25+00:00",
   "skins": [
     {
       "name": "BunTea",
@@ -16,6 +16,13 @@
       "thumb": "哼没关系(绿)_脆-无背景.bdi_py_26_light_thumb.png",
       "full": "哼没关系(绿)_脆-无背景.bdi_py_26_light_thumb.png",
       "file_id": "asset_6b797f95f20e40caa21a2fc90d1b3dfe"
+    },
+    {
+      "name": "pandania",
+      "file": "Pandania_脆-无背景.bdi",
+      "thumb": "Pandania_脆-无背景.bdi_py_26_light_thumb.png",
+      "full": "Pandania_脆-无背景.bdi_py_26_light_thumb.png",
+      "file_id": "asset_c90c449fd71c4ac4af58f1cdc6846f0e"
     }
   ]
 }
