@@ -1,7 +1,7 @@
 {
   "qq_number": "1716895718",
   "group_number": "2162070928",
-  "updated_at": "2026-12-01T12:54:01+00:00",
+  "updated_at": "2026-12-01T12:54:07+00:00",
   "skins": [
     {
       "name": "BunTea",
@@ -86,6 +86,13 @@
       "thumb": "DOMO_闷.bdi_py_26_light_thumb.png",
       "full": "DOMO_闷.bdi_py_26_light_thumb.png",
       "file_id": "asset_e0d7382391864847a97d69ccdf58a5fa"
+    },
+    {
+      "name": "GIKO～meaw",
+      "file": "GIKO～meaw_脆.bdi",
+      "thumb": "GIKO～meaw_脆.bdi_py_26_light_thumb.png",
+      "full": "GIKO～meaw_脆.bdi_py_26_light_thumb.png",
+      "file_id": "asset_38f2a457c33e42d992fd49716717c013"
     }
   ]
 }
