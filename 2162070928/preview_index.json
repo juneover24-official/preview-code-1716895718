@@ -1,7 +1,7 @@
 {
   "qq_number": "1716895718",
   "group_number": "2162070928",
-  "updated_at": "2026-12-02T10:12:58+00:00",
+  "updated_at": "2026-12-02T10:13:06+00:00",
   "skins": [
     {
       "name": "BunTea",
@@ -226,6 +226,13 @@
       "thumb": "疗愈痕_脆-无背景.bdi_py_26_light_thumb.png",
       "full": "疗愈痕_脆-无背景.bdi_py_26_light_thumb.png",
       "file_id": "52150315"
+    },
+    {
+      "name": "疗愈痕",
+      "file": "疗愈痕_闷.bdi",
+      "thumb": "疗愈痕_闷.bdi_py_26_light_thumb.png",
+      "full": "疗愈痕_闷.bdi_py_26_light_thumb.png",
+      "file_id": "52228504"
     }
   ]
 }
