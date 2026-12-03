@@ -1,7 +1,7 @@
 {
   "qq_number": "1716895718",
   "group_number": "2162070928",
-  "updated_at": "2026-12-03T00:26:45+00:00",
+  "updated_at": "2026-12-03T00:27:45+00:00",
   "skins": [
     {
       "name": "BunTea",
@@ -289,6 +289,13 @@
       "thumb": "落花线_闷.bdi_py_26_light_thumb.png",
       "full": "落花线_闷.bdi_py_26_light_thumb.png",
       "file_id": "52282089"
+    },
+    {
+      "name": "落花线",
+      "file": "落花线_脆-无背景.bdi",
+      "thumb": "落花线_脆-无背景.bdi_py_26_light_thumb.png",
+      "full": "落花线_脆-无背景.bdi_py_26_light_thumb.png",
+      "file_id": "52310895"
     }
   ]
 }
