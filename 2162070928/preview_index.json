@@ -1,7 +1,7 @@
 {
   "qq_number": "1716895718",
   "group_number": "2162070928",
-  "updated_at": "2026-12-03T00:56:32+00:00",
+  "updated_at": "2026-12-03T00:56:38+00:00",
   "skins": [
     {
       "name": "BunTea",
@@ -383,17 +383,17 @@
     },
     {
       "name": "傷口難癒合",
-      "file": "傷口難癒合_脆.bdi",
-      "thumb": "傷口難癒合_脆.bdi_py_26_light_thumb.png",
-      "full": "傷口難癒合_脆.bdi_py_26_light_thumb.png",
-      "file_id": "52341011"
-    },
-    {
-      "name": "傷口難癒合",
       "file": "傷口難癒合_脆-无背景.bdi",
       "thumb": "傷口難癒合_脆-无背景.bdi_py_26_light_thumb.png",
       "full": "傷口難癒合_脆-无背景.bdi_py_26_light_thumb.png",
       "file_id": "asset_7ea02a8848d14ffd81299df6cce0421b"
+    },
+    {
+      "name": "傷口難癒合",
+      "file": "傷口難癒合_脆.bdi",
+      "thumb": "傷口難癒合_脆.bdi_py_26_light_thumb.png",
+      "full": "傷口難癒合_脆.bdi_py_26_light_thumb.png",
+      "file_id": "52341011"
     }
   ]
 }
