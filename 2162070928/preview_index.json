@@ -1,7 +1,7 @@
 {
   "qq_number": "1716895718",
   "group_number": "2162070928",
-  "updated_at": "2026-12-03T00:39:28+00:00",
+  "updated_at": "2026-12-03T00:39:49+00:00",
   "skins": [
     {
       "name": "BunTea",
@@ -338,6 +338,13 @@
       "thumb": "齒痛_脆（无漂浮）-无背景.bdi_py_26_light_thumb.png",
       "full": "齒痛_脆（无漂浮）-无背景.bdi_py_26_light_thumb.png",
       "file_id": "asset_45ed1da17c1b42b196c0ed3c8278c982"
+    },
+    {
+      "name": "齒痛",
+      "file": "齒痛_脆（无漂浮）.bdi",
+      "thumb": "齒痛_脆（无漂浮）.bdi_py_26_light_thumb.png",
+      "full": "齒痛_脆（无漂浮）.bdi_py_26_light_thumb.png",
+      "file_id": "52228498"
     }
   ]
 }
